@@ -26,8 +26,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/libpwquality/libpwquality/archive/libpwquality-1.4.5.tar.gz",
-                    "sha256": "602f1f54de52cf1589a60dd44f469a62c90d59a55d381acd45d2d1db9ca6f078",
+                    "url": "https://github.com/libpwquality/libpwquality/archive/libpwquality-1.5.0.tar.gz",
+                    "sha256": "2a04824d81950a2bc961f3706f8c0a19ae91d4dc720b60f5ac7f3818df8aa562",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/libpwquality/libpwquality/releases/latest",
